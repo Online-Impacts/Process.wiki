@@ -1,0 +1,3 @@
+1. Potential client fills out the contact form.
+2. They book a meeting via [calendly](https://calendly.com).
+3. Start [Initial Call](initial-call).
