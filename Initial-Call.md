@@ -11,3 +11,5 @@
 * What are your goals for the project?
 * What are some pain points in your existing process?
 * What functionality are you looking for?
+* What platform is your current website is on?
+  * We can check url on [builtwith](https://builtwith.com).
