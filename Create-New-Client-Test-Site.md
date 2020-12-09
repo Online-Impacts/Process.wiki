@@ -5,8 +5,9 @@
     * Use the password generator built in to create a random password and store away for safe keeping (you can always reset the password if need be).
     * If you don't see the site popup in the cPanel right away, it can take a few minutes.
 3. Go to the [Site List](https://hpanel.hostinger.com/hosting/) and manage the site you just created.
-4. Click on Migrate Site and fill out the following fields:
+4. Click on Migrate Site, choose the `cPanel` tab and fill out the following fields:
     * cPanel URL: `https://hpanel.hostinger.com/hosting/boilerplate.onlineimpacts.org/`
     * Domain to Migrate: `boilerplate.onlineimpacts.org`
     * Username: `u684639143`
     * Password: _Ask Ryan Tvenge (cto@onlineimpacts.org) or Pardhu (president@onlineimpacts.org).
+    * Select Hosting Account: Choose `boilerplate.onlineimpacts.org`.
