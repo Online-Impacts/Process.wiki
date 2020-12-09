@@ -1,5 +1,7 @@
 ## Create Site
 
+We are following these [general instructions](https://www.hostinger.com/tutorials/how-to-migrate-wordpress) using **Method 3**.
+
 1. Log into [Hostinger cPanel](https://hpanel.hostinger.com) and [create a new site](https://hpanel.hostinger.com/hosting/onlineimpacts.org/domains/add-website).
 2. Add domain:
     * If the client already has a live site, create the new site on an onlineimpacts.org subdomain (ex: client_name.onlineimpacts.org).
