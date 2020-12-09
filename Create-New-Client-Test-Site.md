@@ -14,6 +14,7 @@
     * Username: `u684639143`
     * Password: _Ask Ryan Tvenge (cto@onlineimpacts.org) or Pardhu (president@onlineimpacts.org).
     * Select Hosting Account: Choose `boilerplate.onlineimpacts.org`.
+7. Wait awhile as this can take some time.
 
 ## Moving from Test to Live:
 
