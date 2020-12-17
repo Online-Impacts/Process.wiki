@@ -33,7 +33,6 @@ _We are following these [general instructions](https://www.hostinger.com/tutoria
 10. Install `Shipper Pro` and Activate.
 11. Go to `Shipper` in left column and click `Begin Migration` under `API Migration` > `Import`
 12. Choose Boilerplate.onlineimpacts.org and run the migration.
-13. 
 
 ## Moving from Test to Live:
 
