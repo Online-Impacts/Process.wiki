@@ -15,7 +15,7 @@ _We are following these [general instructions](https://www.hostinger.com/tutoria
 
 1. In cPanel under your new site, go to `Website` > `Auto Installer` and select `WordPress`.
 2. Settings:
-  * Choose https://
+  * Choose `https://`
   * Administrator Username: `oi_admin`
   * password: _use the magic wand icon password generator and save in a safe place_
   * Administrator Email: `cto@onlineimpacts.org` (or your online impacts email address)
@@ -23,7 +23,15 @@ _We are following these [general instructions](https://www.hostinger.com/tutoria
   * Language: Choose appropriate language of the website
   * Database: Create New Database
   * Updates: Update only to minor version
-3. Log into the new WordPress site on the domain
+3. Go to `WordPress` > `Dashboard`
+4. Click Setup under SSL Certificate
+5. TODO: Setup cert
+6. Go to `https://boilerplate.onlineimpacts.org/wp-admin/admin.php?page=ai1wm_export` and click Export To… and File.
+7. Once export is done, Download Boilerplate
+8. Log into WordPress (ex: `https://MY_SITE.onlineimpacts.org/admin`
+9. Go to All-In-One WP Migration > Import and Import From File
+10. Choose the export you created on the boilerplate site.
+11. 
 
 ## Moving from Test to Live:
 
