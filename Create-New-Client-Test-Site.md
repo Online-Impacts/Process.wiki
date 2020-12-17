@@ -26,11 +26,14 @@ _We are following these [general instructions](https://www.hostinger.com/tutoria
 3. Go to `Advanced` > `SSL`
 4. Click `Setup` and install the certificate
 5. Go to `WordPress` > `Dashboard` and turn on `Force HTTPs`.
-6. Go to `https://boilerplate.onlineimpacts.org/wp-admin/admin.php?page=ai1wm_export` and click `Export To…` and `File`.
-7. Once export is done, Download Boilerplate
-8. Log into WordPress (ex: `https://MY_SITE.onlineimpacts.org/admin`
-9. Go to `All-In-One WP Migration` > `Import` and `Import From File`
-10. Choose the export you created on the boilerplate site.
+6. Log into WordPress (ex: `https://MY_SITE.onlineimpacts.org/admin`
+7. Go to `Plugins` > `Add New` and click on `Upload Plugin` button in upper left
+8. Add the `wpmudev-updates.zip` plugin (Ask Ryan or Pardhu for the file) and activate.
+9. Click on WPMU DEV in upper left and click `Add Plugins`.
+10. Install `Shipper Pro` and Activate.
+11. Go to `Shipper` in left column and click `Begin Migration` under `API Migration` > `Import`
+12. Choose Boilerplate.onlineimpacts.org and run the migration.
+13. 
 
 ## Moving from Test to Live:
 
