@@ -10,14 +10,21 @@ _We are following these [general instructions](https://www.hostinger.com/tutoria
 4. Submit
     * If you don't see the site popup in the cPanel right away, it can take a few minutes.
 5. Go to the [Site List](https://hpanel.hostinger.com/hosting/) and manage the site you just created.
-6. Click on Migrate Site, choose the `cPanel` tab and fill out the following fields:
-    * cPanel URL: `https://hpanel.hostinger.com/hosting/boilerplate.onlineimpacts.org/`
-    * Domain to Migrate: `boilerplate.onlineimpacts.org`
-    * Username: `u684639143`
-    * Password: _Ask Ryan Tvenge (cto@onlineimpacts.org) or Pardhu (president@onlineimpacts.org).
-    * Select Hosting Account: Choose `boilerplate.onlineimpacts.org`.
-7. Wait awhile as this can take some time.
+
+## Installing WordPress
+
+1. In cPanel under your new site, go to `Website` > `Auto Installer` and select `WordPress`.
+2. Settings:
+  * Choose https://
+  * Administrator Username: `oi_admin`
+  * password: _use the magic wand icon password generator and save in a safe place_
+  * Administrator Email: `cto@onlineimpacts.org` (or your online impacts email address)
+  * Website Title: Your client's name (but this doesn't much matter because we'll be overwriting this on the boilerplate migration)
+  * Language: Choose appropriate language of the website
+  * Database: Create New Database
+  * Updates: Update only to minor version
+3. Log into the new WordPress site on the domain
 
 ## Moving from Test to Live:
 
-TODO
+_TODO_
