@@ -37,6 +37,21 @@
 * What about your services differentiates you from other similar nonprofits?
 * [Other Questions to Ask](https://www.sendible.com/insights/social-media-questionnaire)
 
+#### Design questions
+
+* Do you have existing branding?
+  * Styleguide, colors, fonts, logo (vector if possible; SVG, AI, PDF)
+* Do you have a logo or digital assets?
+* Do you have any images or existing graphics?
+* What would top-level pages on the site look like and which are most important?
+  * aka Site Map
+* Walk us through how you get things processed on your website.
+  * Trying to get an overview of the user flow
+* What are some Calls to Action on the site? (ex: contact form, donation, email signup)
+* Do you have any social accounts?
+* Would you like us to train any volunteers on Canva to create graphics?
+* Do you have any existing content?
+
 ## Design
 
 
@@ -44,6 +59,8 @@
 ## Development
 
 ## QA
+
+
 
 ## Launch
 
