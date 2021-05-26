@@ -69,6 +69,11 @@
 * What is the typical “sales” process/cycle (ex. user calls, then fills form, then sets appointment or pays donation, etc)?
 * What has historically been your most effective advertising method?
 * What are your biggest concerns with working with us for online marketing?
+* Has the site ever been penalized in the past, or had a significant traffic drop?
+* Are there “copies” of your site that may live elsewhere on the web?
+* Do you already have a content calendar?
+* Are there any publications/websites that are frequently read by your target audience? Who would you identify as “thought leaders” in your space?
+* Have you done SEO or PPC previously with an agency? If so, do you have copies of their previous audits or reports?
 
 #### Design questions
 
