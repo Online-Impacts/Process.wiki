@@ -21,9 +21,9 @@
 * We can check url on [BuiltWith](https://builtwith.com).
 * Can you give us admin access to the site so we can look at what's going on?
 * What emails need admin access to the new site?
-* What are you Key Performance Indicators (KPI's)
-* What do you look to achieve in the first 3 months.
-* What are you current roadblocks in Marketing.
+* What are you Key Performance Indicators (KPI's)?
+* What do you look to achieve in the first 3 months?
+* What are you current roadblocks in Marketing?
 * What is your target demographic?
 * What is your target geography?
 * What are the main topics/subjects around your nonprofit?
@@ -39,7 +39,6 @@
 
 #### More Marketing Questions
 
-* Hey Ryan! Please let me know if you could add these additional questions to the process question list:
 * What is the target demographic (age, gender, interests, location)? Who are your target customers or “best” customers that you want most to purchase or use your site? Are there types of customers that you are looking to avoid?
 * Are other nonprofits (in your niche) using digital marketing strategies that you would want to incorporate in your own digital marketing strategy?
 * Who at your company can be used as the “face” of the company?
@@ -65,6 +64,11 @@
 * What level of approval is needed for each step of marketing, web development, and design?
 * What are some key reasons your best prospects don’t choose you?
 * Do you have Google Analytics installed already? Is there something you suspect that “isn’t quite right” in your data?
+* Is the organization offering any upcoming promotions, sales, deals in the next 6 months? (Donations campaigns, etc.)
+* What are the short- and long-term goals of the organization?
+* What is the typical “sales” process/cycle (ex. user calls, then fills form, then sets appointment or pays donation, etc)?
+* What has historically been your most effective advertising method?
+* What are your biggest concerns with working with us for online marketing?
 
 #### Design questions
 
@@ -95,4 +99,4 @@
 
 ## Free or Discounted Services
 
-* GSuite for nonprofits
+* GSuite for Nonprofits
