@@ -39,15 +39,10 @@
 
 #### More Marketing Questions
 
-* What is the target demographic (age, gender, interests, location)? Who are your target customers or “best” customers that you want most to purchase or use your site? Are there types of customers that you are looking to avoid?
 * Are other nonprofits (in your niche) using digital marketing strategies that you would want to incorporate in your own digital marketing strategy?
 * Who at your company can be used as the “face” of the company?
-* Where are all of your specific office locations?
-* Do you have additional background information that you would want the public to know about (ex. awards you’ve on, how long you’ve been in business, etc)
-* Are you using any additional features on your website, such as Chat, E-mail Newsletter, etc?
 * What are 5-10 questions that your customers most frequently ask?
-* What content topics do you want your customers to know or read about about?
-* Do you own any other subdomains or domains that are connected to your current website URL?
+* What content topics do you want your customers to know or read about?
 * How often is reporting expected? (Google Analytics/SEO/PPC)
 * Are you using marketing automation software?
 * What metric(s) are you most interested in improving? Leads, revenue, subscribers, app installations, website visits, phone calls, rankings?
@@ -74,6 +69,14 @@
 * Do you already have a content calendar?
 * Are there any publications/websites that are frequently read by your target audience? Who would you identify as “thought leaders” in your space?
 * Have you done SEO or PPC previously with an agency? If so, do you have copies of their previous audits or reports?
+
+#### Questions for Intake Form
+
+* What is the target demographic (age, gender, interests, location)? Who are your target customers or “best” customers that you want most to purchase or use your site? Are there types of customers that you are looking to avoid?
+* Where are all of your specific office locations?
+* Do you have additional background information that you would want the public to know about (ex. awards you’ve won, how long you’ve been in business, etc)
+* Are you using any additional features on your website, such as Chat, E-mail Newsletter, etc?
+* Do you own any other subdomains (Ex: shop.mygreatnonprofit.com) or domains (Ex: mygreatnonprofit.com) that are connected to your current website URL?
 
 #### Design questions
 
